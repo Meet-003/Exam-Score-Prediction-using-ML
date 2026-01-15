@@ -3,6 +3,7 @@
 This project focuses on predicting **students’ exam scores** based on academic and lifestyle-related factors using **Machine Learning regression models**.  
 It demonstrates a complete **end-to-end ML workflow**, from data preprocessing to model evaluation.
 
+This is a Kaggle Dataset which you can download from here [Exam Score Prediction Dataset](https://www.kaggle.com/datasets/kundanbedmutha/exam-score-prediction-dataset)
 ---
 
 ## 🎯 Problem Statement
